@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env
+.env.local
+public/models/tiny_face_detector_model-shard1
+public/models/face_landmark_68_tiny_model-shard1
+public/models/face_recognition_model-shard1
+public/models/face_recognition_model-shard2
+.DS_Store

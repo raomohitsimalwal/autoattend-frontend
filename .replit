@@ -1,0 +1,16 @@
+run = "npm run start"
+
+[nix]
+channel = "stable-23_11"
+
+[env]
+NEXT_TELEMETRY_DISABLED = "1"
+
+[deployment]
+run = ["sh", "-c", "npm run start"]
+build = ["sh", "-c", "npm run build"]
+deploymentTarget = "cloudrun"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
